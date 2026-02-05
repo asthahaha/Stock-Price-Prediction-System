@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html>
+<body style="text-align:center">
+
+<h2>Stock Price Prediction</h2>
+
+<form method="POST">
+<input name="stock" placeholder="AAPL" required>
+<br><br>
+<button type="submit">Predict</button>
+</form>
+
+{% if image %}
+<br>
+<img src="{{ url_for('static', filename='plot.png') }}" width="700">
+{% endif %}
+
+</body>
+</html>
